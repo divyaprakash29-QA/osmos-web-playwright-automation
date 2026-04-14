@@ -1,0 +1,115 @@
+
+Running 1 test using 1 worker
+
+{"timestamp":"2026-04-13T06:45:09.976Z","level":"INFO","message":"Selected filter column: Campaign Name"}
+{"timestamp":"2026-04-13T06:45:10.520Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (10th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\"]"}
+{"timestamp":"2026-04-13T06:45:10.520Z","level":"INFO","message":"Column Status: [Campaign Name] → DATA_PRESENT | randomValue=\"BYOT Campaign - (10th Apr | 15:29)\""}
+{"timestamp":"2026-04-13T06:45:12.675Z","level":"INFO","message":"Selected operator: contains"}
+{"timestamp":"2026-04-13T06:45:12.675Z","level":"INFO","message":"Filter input: [Campaign Name | contains | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:45:29.549Z","level":"INFO","message":"--- ASSERT: [Campaign Name | contains | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:45:29.949Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\"]"}
+{"timestamp":"2026-04-13T06:45:29.962Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | contains | \"BYOT Campaign - (10th Apr | 15:29)\"] — 1 rows validated"}
+{"timestamp":"2026-04-13T06:45:30.043Z","level":"INFO","message":"Applied filter pill: Campaign Name containsBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:45:32.650Z","level":"INFO","message":"Selected operator: does not contains"}
+{"timestamp":"2026-04-13T06:45:32.652Z","level":"INFO","message":"Filter input: [Campaign Name | does not contains | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:45:49.179Z","level":"INFO","message":"--- ASSERT: [Campaign Name | does not contains | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:45:49.660Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-13T06:45:49.701Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | does not contains | \"BYOT Campaign - (10th Apr | 15:29)\"] — 15 rows validated"}
+{"timestamp":"2026-04-13T06:45:49.789Z","level":"INFO","message":"Applied filter pill: Campaign Name does not containsBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:45:52.950Z","level":"INFO","message":"Selected operator: is"}
+{"timestamp":"2026-04-13T06:45:52.951Z","level":"INFO","message":"Filter input: [Campaign Name | is | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:46:09.792Z","level":"INFO","message":"--- ASSERT: [Campaign Name | is | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:46:10.171Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\"]"}
+{"timestamp":"2026-04-13T06:46:10.177Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | is | \"BYOT Campaign - (10th Apr | 15:29)\"] — 1 rows validated"}
+{"timestamp":"2026-04-13T06:46:10.237Z","level":"INFO","message":"Applied filter pill: Campaign Name isBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:46:12.926Z","level":"INFO","message":"Selected operator: is not"}
+{"timestamp":"2026-04-13T06:46:12.926Z","level":"INFO","message":"Filter input: [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:46:29.493Z","level":"INFO","message":"--- ASSERT: [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:46:29.967Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-13T06:46:30.002Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:29)\"] — 15 rows validated"}
+{"timestamp":"2026-04-13T06:46:30.102Z","level":"INFO","message":"Applied filter pill: Campaign Name is notBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:46:33.038Z","level":"INFO","message":"Selected operator: has any of"}
+{"timestamp":"2026-04-13T06:46:33.039Z","level":"INFO","message":"Filter input: [Campaign Name | has any of | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:46:49.848Z","level":"INFO","message":"--- ASSERT: [Campaign Name | has any of | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:46:50.315Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\"]"}
+{"timestamp":"2026-04-13T06:46:50.320Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | has any of | \"BYOT Campaign - (10th Apr | 15:29)\"] — 1 rows validated"}
+{"timestamp":"2026-04-13T06:46:50.389Z","level":"INFO","message":"Applied filter pill: Campaign Name has any ofBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:46:52.996Z","level":"INFO","message":"Selected operator: has none of"}
+{"timestamp":"2026-04-13T06:46:52.998Z","level":"INFO","message":"Filter input: [Campaign Name | has none of | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:47:09.729Z","level":"INFO","message":"--- ASSERT: [Campaign Name | has none of | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:47:10.204Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-13T06:47:10.233Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | has none of | \"BYOT Campaign - (10th Apr | 15:29)\"] — 15 rows validated"}
+{"timestamp":"2026-04-13T06:47:10.332Z","level":"INFO","message":"Applied filter pill: Campaign Name has none ofBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:47:13.373Z","level":"INFO","message":"Selected operator: starts with"}
+{"timestamp":"2026-04-13T06:47:13.374Z","level":"INFO","message":"Filter input: [Campaign Name | starts with | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:47:30.136Z","level":"INFO","message":"--- ASSERT: [Campaign Name | starts with | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:47:30.514Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\"]"}
+{"timestamp":"2026-04-13T06:47:30.518Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | starts with | \"BYOT Campaign - (10th Apr | 15:29)\"] — 1 rows validated"}
+{"timestamp":"2026-04-13T06:47:30.579Z","level":"INFO","message":"Applied filter pill: Campaign Name starts withBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:47:33.184Z","level":"INFO","message":"Selected operator: ends with"}
+{"timestamp":"2026-04-13T06:47:33.185Z","level":"INFO","message":"Filter input: [Campaign Name | ends with | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:47:49.721Z","level":"INFO","message":"--- ASSERT: [Campaign Name | ends with | \"BYOT Campaign - (10th Apr | 15:29)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:47:50.066Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\"]"}
+{"timestamp":"2026-04-13T06:47:50.070Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | ends with | \"BYOT Campaign - (10th Apr | 15:29)\"] — 1 rows validated"}
+{"timestamp":"2026-04-13T06:47:50.124Z","level":"INFO","message":"Applied filter pill: Campaign Name ends withBYOT Campaign - (10th Apr | 15:29)"}
+{"timestamp":"2026-04-13T06:47:52.166Z","level":"INFO","message":"Selected filter column: Campaign ID"}
+{"timestamp":"2026-04-13T06:47:52.833Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107094\",\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\",\"1106915\",\"1106914\",\"1106913\",\"1106912\",\"1106911\"]"}
+{"timestamp":"2026-04-13T06:47:52.834Z","level":"INFO","message":"Column Status: [Campaign ID] → DATA_PRESENT | randomValue=\"1106912\""}
+{"timestamp":"2026-04-13T06:47:54.650Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-13T06:47:54.651Z","level":"INFO","message":"Filter input: [Campaign ID | equals (=) | \"1106912\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-13T06:48:11.163Z","level":"INFO","message":"--- ASSERT: [Campaign ID | equals (=) | \"1106912\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-13T06:48:18.507Z","level":"INFO","message":"Column [Campaign ID] not readable after filter: Column not found after horizontal scroll: Campaign ID"}
+  x  1 [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input (3.8m)
+
+
+  1) [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input 
+
+    Error: [Campaign ID | equals (=) | "1106912"] DATA_PRESENT but no rows displayed — UI inconsistency
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32mtrue[39m
+    Received: [31mfalse[39m
+
+       at pages\BYOT\campaignTable.page.js:409
+
+      407 |     // Case 3 — DATA_PRESENT but no rows shown → fail (UI inconsistency)
+      408 |     if (columnDataStatus === 'DATA_PRESENT' && !hasRows) {
+    > 409 |       expect(hasRows, `[${columnName} | ${operatorText} | "${filterValue}"] DATA_PRESENT but no rows displayed — UI inconsistency`).toBe(true);
+          |                                                                                                                                     ^
+      410 |       return;
+      411 |     }
+      412 |
+        at CampaignTablePage.assertFilterResult (C:\Users\Org\Documents\OSMOS_PRODUCT_WEBAUTOMATION_PLAYWRIGHT\pages\BYOT\campaignTable.page.js:409:133)
+        at CampaignTablePage.processOneOperator (C:\Users\Org\Documents\OSMOS_PRODUCT_WEBAUTOMATION_PLAYWRIGHT\pages\BYOT\campaignTable.page.js:364:5)
+        at CampaignTablePage.iterateAllColumnAndOperatorOptions (C:\Users\Org\Documents\OSMOS_PRODUCT_WEBAUTOMATION_PLAYWRIGHT\pages\BYOT\campaignTable.page.js:338:9)
+        at C:\Users\Org\Documents\OSMOS_PRODUCT_WEBAUTOMATION_PLAYWRIGHT\tests\BYOT\campaignTable.spec.js:27:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\test-failed-2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\video-1.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\error-context.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input 

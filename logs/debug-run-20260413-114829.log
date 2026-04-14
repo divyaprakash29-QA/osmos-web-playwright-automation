@@ -1,0 +1,38 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input
+[1A[2K  1) [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input 
+
+    Error: browserType.launch: Target page, context or browser has been closed
+    Browser logs:
+
+    <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --no-sandbox --user-data-dir=C:\Users\Org\AppData\Local\Temp\playwright_chromiumdev_profile-vDrBFx --remote-debugging-pipe --no-startup-window
+    <launched> pid=27460
+    Call log:
+    [2m  - <launching> C:\Program Files\Google\Chrome\Application\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AcceptCHFrame,AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --no-sandbox --user-data-dir=C:\Users\Org\AppData\Local\Temp\playwright_chromiumdev_profile-vDrBFx --remote-debugging-pipe --no-startup-window[22m
+    [2m  - <launched> pid=27460[22m
+    [2m  - [pid=27460] <gracefully close start>[22m
+    [2m  - [pid=27460] <kill>[22m
+    [2m  - [pid=27460] <will force kill>[22m
+    [2m  - [pid=27460] taskkill stderr: ERROR: The process "27460" not found.[22m
+    [2m  - [pid=27460] <process did exit: exitCode=0, signal=null>[22m
+    [2m  - [pid=27460] starting temporary directories cleanup[22m
+    [2m  - [pid=27460] finished temporary directories cleanup[22m
+    [2m  - [pid=27460] <gracefully close end>[22m
+
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\tests-BYOT-campaignTable-V-70e48--for-invalid-or-empty-input-Chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[31mTesting stopped early after 1 maximum allowed failures.[39m
+
+[1A[2K  1 failed
+    [Chrome] › tests\BYOT\campaignTable.spec.js:4:1 › Verify Add Filter returns correct results for valid input and no results for invalid or empty input 
+  1 error was not a part of any test, see above for details

@@ -1,0 +1,250 @@
+{"timestamp":"2026-04-14T05:40:44.986Z","level":"INFO","message":"Selected filter column: Campaign Name"}
+{"timestamp":"2026-04-14T05:40:45.769Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (10th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\"]"}
+{"timestamp":"2026-04-14T05:40:45.770Z","level":"INFO","message":"Column Status: [Campaign Name] → DATA_PRESENT | randomValue=\"BYOT Campaign - (10th Apr | 15:30)\" | realValuesCount=15"}
+{"timestamp":"2026-04-14T05:40:48.371Z","level":"INFO","message":"Selected operator: contains"}
+{"timestamp":"2026-04-14T05:40:48.376Z","level":"INFO","message":"Filter input: [Campaign Name | contains | \"BYOT Campaign - (9th Apr | 17:25)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:41:05.441Z","level":"INFO","message":"--- ASSERT: [Campaign Name | contains | \"BYOT Campaign - (9th Apr | 17:25)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:41:05.957Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (9th Apr | 17:25)\"]"}
+{"timestamp":"2026-04-14T05:41:05.973Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | contains | \"BYOT Campaign - (9th Apr | 17:25)\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:41:06.075Z","level":"INFO","message":"Applied filter pill: Campaign Name containsBYOT Campaign - (9th Apr | 17:25)"}
+{"timestamp":"2026-04-14T05:41:08.760Z","level":"INFO","message":"Selected operator: does not contains"}
+{"timestamp":"2026-04-14T05:41:08.763Z","level":"INFO","message":"Filter input: [Campaign Name | does not contains | \"BYOT Campaign - (9th Apr | 17:26)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:41:25.491Z","level":"INFO","message":"--- ASSERT: [Campaign Name | does not contains | \"BYOT Campaign - (9th Apr | 17:26)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:41:26.163Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (10th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-14T05:41:26.247Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | does not contains | \"BYOT Campaign - (9th Apr | 17:26)\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:41:26.440Z","level":"INFO","message":"Applied filter pill: Campaign Name does not containsBYOT Campaign - (9th Apr | 17:26)"}
+{"timestamp":"2026-04-14T05:41:29.430Z","level":"INFO","message":"Selected operator: is"}
+{"timestamp":"2026-04-14T05:41:29.432Z","level":"INFO","message":"Filter input: [Campaign Name | is | \"BYOT Campaign - (9th Apr | 17:13)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:41:46.525Z","level":"INFO","message":"--- ASSERT: [Campaign Name | is | \"BYOT Campaign - (9th Apr | 17:13)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:41:47.109Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (9th Apr | 17:13)\"]"}
+{"timestamp":"2026-04-14T05:41:47.118Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | is | \"BYOT Campaign - (9th Apr | 17:13)\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:41:47.253Z","level":"INFO","message":"Applied filter pill: Campaign Name isBYOT Campaign - (9th Apr | 17:13)"}
+{"timestamp":"2026-04-14T05:41:49.798Z","level":"INFO","message":"Selected operator: is not"}
+{"timestamp":"2026-04-14T05:41:49.800Z","level":"INFO","message":"Filter input: [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:30)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:42:06.754Z","level":"INFO","message":"--- ASSERT: [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:30)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:42:07.433Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:25)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-14T05:42:07.502Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | is not | \"BYOT Campaign - (10th Apr | 15:30)\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:42:07.619Z","level":"INFO","message":"Applied filter pill: Campaign Name is notBYOT Campaign - (10th Apr | 15:30)"}
+{"timestamp":"2026-04-14T05:42:10.774Z","level":"INFO","message":"Selected operator: has any of"}
+{"timestamp":"2026-04-14T05:42:10.777Z","level":"INFO","message":"Filter input: [Campaign Name | has any of | \"BYOT Campaign - (9th Apr | 17:13)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:42:27.759Z","level":"INFO","message":"--- ASSERT: [Campaign Name | has any of | \"BYOT Campaign - (9th Apr | 17:13)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:42:28.341Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (9th Apr | 17:13)\"]"}
+{"timestamp":"2026-04-14T05:42:28.350Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | has any of | \"BYOT Campaign - (9th Apr | 17:13)\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:42:28.459Z","level":"INFO","message":"Applied filter pill: Campaign Name has any ofBYOT Campaign - (9th Apr | 17:13)"}
+{"timestamp":"2026-04-14T05:42:31.364Z","level":"INFO","message":"Selected operator: has none of"}
+{"timestamp":"2026-04-14T05:42:31.368Z","level":"INFO","message":"Filter input: [Campaign Name | has none of | \"BYOT Campaign - (9th Apr | 17:25)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:42:48.305Z","level":"INFO","message":"--- ASSERT: [Campaign Name | has none of | \"BYOT Campaign - (9th Apr | 17:25)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:42:48.998Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (10th Apr | 15:30)\",\"BYOT Campaign - (10th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 19:22)\",\"BYOT Campaign - (9th Apr | 17:30)\",\"BYOT Campaign - (9th Apr | 17:28)\",\"BYOT Campaign - (9th Apr | 17:26)\",\"BYOT Campaign - (9th Apr | 17:13)\",\"BYOT Campaign - (9th Apr | 16:30)\",\"BYOT Campaign - (9th Apr | 16:16)\",\"BYOT Campaign - (9th Apr | 15:29)\",\"BYOT Campaign - (9th Apr | 15:28)\",\"BYOT Campaign - (9th Apr | 15:25)\",\"BYOT Campaign - (9th Apr | 15:24)\",\"BYOT Campaign - (9th Apr | 15:23)\",\"BYOT Campaign - (9th Apr | 15:22)\"]"}
+{"timestamp":"2026-04-14T05:42:49.054Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | has none of | \"BYOT Campaign - (9th Apr | 17:25)\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:42:49.245Z","level":"INFO","message":"Applied filter pill: Campaign Name has none ofBYOT Campaign - (9th Apr | 17:25)"}
+{"timestamp":"2026-04-14T05:42:52.727Z","level":"INFO","message":"Selected operator: starts with"}
+{"timestamp":"2026-04-14T05:42:52.728Z","level":"INFO","message":"Filter input: [Campaign Name | starts with | \"BYOT Campaign - (9th Apr | 16:16)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:43:09.915Z","level":"INFO","message":"--- ASSERT: [Campaign Name | starts with | \"BYOT Campaign - (9th Apr | 16:16)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:43:10.809Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (9th Apr | 16:16)\"]"}
+{"timestamp":"2026-04-14T05:43:10.822Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | starts with | \"BYOT Campaign - (9th Apr | 16:16)\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:43:10.948Z","level":"INFO","message":"Applied filter pill: Campaign Name starts withBYOT Campaign - (9th Apr | 16:16)"}
+{"timestamp":"2026-04-14T05:43:14.137Z","level":"INFO","message":"Selected operator: ends with"}
+{"timestamp":"2026-04-14T05:43:14.139Z","level":"INFO","message":"Filter input: [Campaign Name | ends with | \"BYOT Campaign - (9th Apr | 15:23)\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:43:30.914Z","level":"INFO","message":"--- ASSERT: [Campaign Name | ends with | \"BYOT Campaign - (9th Apr | 15:23)\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:43:31.365Z","level":"INFO","message":"Campaign Table [Campaign Name] Raw Data: [\"BYOT Campaign - (9th Apr | 15:23)\"]"}
+{"timestamp":"2026-04-14T05:43:31.371Z","level":"INFO","message":"PASS (Case 1): [Campaign Name | ends with | \"BYOT Campaign - (9th Apr | 15:23)\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:43:31.482Z","level":"INFO","message":"Applied filter pill: Campaign Name ends withBYOT Campaign - (9th Apr | 15:23)"}
+{"timestamp":"2026-04-14T05:43:33.559Z","level":"INFO","message":"Selected filter column: Campaign ID"}
+{"timestamp":"2026-04-14T05:43:34.831Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107094\",\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\",\"1106915\",\"1106914\",\"1106913\",\"1106912\",\"1106911\"]"}
+{"timestamp":"2026-04-14T05:43:34.832Z","level":"INFO","message":"Column Status: [Campaign ID] → DATA_PRESENT | randomValue=\"1106918\" | realValuesCount=15"}
+{"timestamp":"2026-04-14T05:43:36.855Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-14T05:43:36.857Z","level":"INFO","message":"Filter input: [Campaign ID | equals (=) | \"1106911\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:43:53.550Z","level":"INFO","message":"--- ASSERT: [Campaign ID | equals (=) | \"1106911\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:43:54.254Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1106911\"]"}
+{"timestamp":"2026-04-14T05:43:54.263Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | equals (=) | \"1106911\"] — 1 rows validated"}
+{"timestamp":"2026-04-14T05:43:54.382Z","level":"INFO","message":"Applied filter pill: Campaign ID equals (=)1106911"}
+{"timestamp":"2026-04-14T05:43:56.741Z","level":"INFO","message":"Selected operator: not equals (≠)"}
+{"timestamp":"2026-04-14T05:43:56.743Z","level":"INFO","message":"Filter input: [Campaign ID | not equals (≠) | \"1106911\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:44:13.570Z","level":"INFO","message":"--- ASSERT: [Campaign ID | not equals (≠) | \"1106911\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:44:14.321Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107094\",\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\",\"1106915\",\"1106914\",\"1106913\",\"1106912\",\"1106910\"]"}
+{"timestamp":"2026-04-14T05:44:14.379Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | not equals (≠) | \"1106911\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:44:14.517Z","level":"INFO","message":"Applied filter pill: Campaign ID not equals (≠)1106911"}
+{"timestamp":"2026-04-14T05:44:17.409Z","level":"INFO","message":"Selected operator: less than (<)"}
+{"timestamp":"2026-04-14T05:44:17.411Z","level":"INFO","message":"Filter input: [Campaign ID | less than (<) | \"1107094\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:44:34.483Z","level":"INFO","message":"--- ASSERT: [Campaign ID | less than (<) | \"1107094\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:44:35.446Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\",\"1106915\",\"1106914\",\"1106913\",\"1106912\",\"1106911\",\"1106910\"]"}
+{"timestamp":"2026-04-14T05:44:35.515Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | less than (<) | \"1107094\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:44:35.668Z","level":"INFO","message":"Applied filter pill: Campaign ID less than (<)1107094"}
+{"timestamp":"2026-04-14T05:44:38.467Z","level":"INFO","message":"Selected operator: less than or equals (<=)"}
+{"timestamp":"2026-04-14T05:44:38.468Z","level":"INFO","message":"Filter input: [Campaign ID | less than or equals (<=) | \"1106915\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:44:55.658Z","level":"INFO","message":"--- ASSERT: [Campaign ID | less than or equals (<=) | \"1106915\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:44:56.378Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1106915\",\"1106914\",\"1106913\",\"1106912\",\"1106911\",\"1106910\",\"1106909\",\"1106908\",\"1106905\",\"1106904\",\"1106903\",\"1106902\",\"1106840\",\"1106839\",\"1106838\"]"}
+{"timestamp":"2026-04-14T05:44:56.482Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | less than or equals (<=) | \"1106915\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:44:56.622Z","level":"INFO","message":"Applied filter pill: Campaign ID less than or equals (<=)1106915"}
+{"timestamp":"2026-04-14T05:44:59.620Z","level":"INFO","message":"Selected operator: greater than (>)"}
+{"timestamp":"2026-04-14T05:44:59.622Z","level":"INFO","message":"Filter input: [Campaign ID | greater than (>) | \"1106914\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:45:17.079Z","level":"INFO","message":"--- ASSERT: [Campaign ID | greater than (>) | \"1106914\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:45:18.213Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107094\",\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\",\"1106915\"]"}
+{"timestamp":"2026-04-14T05:45:18.284Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | greater than (>) | \"1106914\"] — 11 rows validated"}
+{"timestamp":"2026-04-14T05:45:18.411Z","level":"INFO","message":"Applied filter pill: Campaign ID greater than (>)1106914"}
+{"timestamp":"2026-04-14T05:45:22.115Z","level":"INFO","message":"Selected operator: greater than or equals (>=)"}
+{"timestamp":"2026-04-14T05:45:22.116Z","level":"INFO","message":"Filter input: [Campaign ID | greater than or equals (>=) | \"1106918\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:45:39.728Z","level":"INFO","message":"--- ASSERT: [Campaign ID | greater than or equals (>=) | \"1106918\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:45:40.826Z","level":"INFO","message":"Campaign Table [Campaign ID] Raw Data: [\"1107094\",\"1107093\",\"1106991\",\"1106924\",\"1106923\",\"1106922\",\"1106921\",\"1106920\",\"1106919\",\"1106918\"]"}
+{"timestamp":"2026-04-14T05:45:40.857Z","level":"INFO","message":"PASS (Case 1): [Campaign ID | greater than or equals (>=) | \"1106918\"] — 10 rows validated"}
+{"timestamp":"2026-04-14T05:45:41.110Z","level":"INFO","message":"Applied filter pill: Campaign ID greater than or equals (>=)1106918"}
+{"timestamp":"2026-04-14T05:45:44.399Z","level":"INFO","message":"Selected filter column: Creation Date"}
+{"timestamp":"2026-04-14T05:45:46.428Z","level":"INFO","message":"Campaign Table [Creation Date] Raw Data: [\"10 Apr 26 03:30:32 PM +05:30\",\"10 Apr 26 03:29:24 PM +05:30\",\"09 Apr 26 07:22:50 PM +05:30\",\"09 Apr 26 05:31:32 PM +05:30\",\"09 Apr 26 05:28:21 PM +05:30\",\"09 Apr 26 05:26:34 PM +05:30\",\"09 Apr 26 05:25:16 PM +05:30\",\"09 Apr 26 05:13:17 PM +05:30\",\"09 Apr 26 04:20:54 PM +05:30\",\"09 Apr 26 04:16:43 PM +05:30\",\"09 Apr 26 03:30:00 PM +05:30\",\"09 Apr 26 03:28:23 PM +05:30\",\"09 Apr 26 03:25:53 PM +05:30\",\"09 Apr 26 03:24:36 PM +05:30\",\"09 Apr 26 03:23:26 PM +05:30\"]"}
+{"timestamp":"2026-04-14T05:45:46.431Z","level":"INFO","message":"Column Status: [Creation Date] → DATA_PRESENT | randomValue=\"09 Apr 26 05:31:32 PM +05:30\" | realValuesCount=15"}
+{"timestamp":"2026-04-14T05:45:49.314Z","level":"INFO","message":"Selected operator: less than (<)"}
+{"timestamp":"2026-04-14T05:45:49.316Z","level":"INFO","message":"Filter input: [Creation Date | less than (<) | \"09 Apr 26 05:25:16 PM +05:30\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:45:49.627Z","level":"INFO","message":"Selecting date from picker: 9 April 2026"}
+{"timestamp":"2026-04-14T05:45:53.892Z","level":"INFO","message":"Date selected: 9 April 2026"}
+{"timestamp":"2026-04-14T05:45:53.894Z","level":"INFO","message":"Selecting time from picker (24h): 17:25"}
+{"timestamp":"2026-04-14T05:45:56.173Z","level":"INFO","message":"Minute \"25\" not in picker options [0,15,30,45] — snapped to \"15\""}
+{"timestamp":"2026-04-14T05:45:56.793Z","level":"INFO","message":"Time selected (24h): 17:15"}
+{"timestamp":"2026-04-14T05:46:14.378Z","level":"INFO","message":"--- ASSERT: [Creation Date | less than (<) | \"09 Apr 26, 05:15 PM\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:46:15.711Z","level":"INFO","message":"Campaign Table [Creation Date] Raw Data: [\"09 Apr 26 05:13:17 PM +05:30\",\"09 Apr 26 04:20:54 PM +05:30\",\"09 Apr 26 04:16:43 PM +05:30\",\"09 Apr 26 03:30:00 PM +05:30\",\"09 Apr 26 03:28:23 PM +05:30\",\"09 Apr 26 03:25:53 PM +05:30\",\"09 Apr 26 03:24:36 PM +05:30\",\"09 Apr 26 03:23:26 PM +05:30\",\"09 Apr 26 03:22:36 PM +05:30\",\"09 Apr 26 03:19:56 PM +05:30\",\"09 Apr 26 03:15:58 PM +05:30\",\"09 Apr 26 03:11:48 PM +05:30\",\"09 Apr 26 03:10:54 PM +05:30\",\"09 Apr 26 02:57:22 PM +05:30\",\"09 Apr 26 02:54:28 PM +05:30\"]"}
+{"timestamp":"2026-04-14T05:46:15.756Z","level":"INFO","message":"PASS (Case 1): [Creation Date | less than (<) | \"09 Apr 26, 05:15 PM\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:46:16.093Z","level":"INFO","message":"Applied filter pill: Creation Date less than (<)09 Apr 26, 05:15 PM +05:30"}
+{"timestamp":"2026-04-14T05:46:19.781Z","level":"INFO","message":"Selected operator: less than or equals (<=)"}
+{"timestamp":"2026-04-14T05:46:19.783Z","level":"INFO","message":"Filter input: [Creation Date | less than or equals (<=) | \"09 Apr 26 05:28:21 PM +05:30\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:46:20.072Z","level":"INFO","message":"Selecting date from picker: 9 April 2026"}
+{"timestamp":"2026-04-14T05:46:24.390Z","level":"INFO","message":"Date selected: 9 April 2026"}
+{"timestamp":"2026-04-14T05:46:24.391Z","level":"INFO","message":"Selecting time from picker (24h): 17:28"}
+{"timestamp":"2026-04-14T05:46:26.937Z","level":"INFO","message":"Minute \"28\" not in picker options [0,15,30,45] — snapped to \"15\""}
+{"timestamp":"2026-04-14T05:46:27.612Z","level":"INFO","message":"Time selected (24h): 17:15"}
+{"timestamp":"2026-04-14T05:46:45.275Z","level":"INFO","message":"--- ASSERT: [Creation Date | less than or equals (<=) | \"09 Apr 26, 05:15 PM\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:46:46.464Z","level":"INFO","message":"Campaign Table [Creation Date] Raw Data: [\"09 Apr 26 05:13:17 PM +05:30\",\"09 Apr 26 04:20:54 PM +05:30\",\"09 Apr 26 04:16:43 PM +05:30\",\"09 Apr 26 03:30:00 PM +05:30\",\"09 Apr 26 03:28:23 PM +05:30\",\"09 Apr 26 03:25:53 PM +05:30\",\"09 Apr 26 03:24:36 PM +05:30\",\"09 Apr 26 03:23:26 PM +05:30\",\"09 Apr 26 03:22:36 PM +05:30\",\"09 Apr 26 03:19:56 PM +05:30\",\"09 Apr 26 03:15:58 PM +05:30\",\"09 Apr 26 03:11:48 PM +05:30\",\"09 Apr 26 03:10:54 PM +05:30\",\"09 Apr 26 02:57:22 PM +05:30\",\"09 Apr 26 02:54:28 PM +05:30\"]"}
+{"timestamp":"2026-04-14T05:46:46.503Z","level":"INFO","message":"PASS (Case 1): [Creation Date | less than or equals (<=) | \"09 Apr 26, 05:15 PM\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:46:46.656Z","level":"INFO","message":"Applied filter pill: Creation Date less than or equals (<=)09 Apr 26, 05:15 PM +05:30"}
+{"timestamp":"2026-04-14T05:46:50.035Z","level":"INFO","message":"Selected operator: greater than (>)"}
+{"timestamp":"2026-04-14T05:46:50.037Z","level":"INFO","message":"Filter input: [Creation Date | greater than (>) | \"09 Apr 26 05:25:16 PM +05:30\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:46:50.321Z","level":"INFO","message":"Selecting date from picker: 9 April 2026"}
+{"timestamp":"2026-04-14T05:46:54.623Z","level":"INFO","message":"Date selected: 9 April 2026"}
+{"timestamp":"2026-04-14T05:46:54.624Z","level":"INFO","message":"Selecting time from picker (24h): 17:25"}
+{"timestamp":"2026-04-14T05:46:57.040Z","level":"INFO","message":"Minute \"25\" not in picker options [0,15,30,45] — snapped to \"15\""}
+{"timestamp":"2026-04-14T05:46:57.673Z","level":"INFO","message":"Time selected (24h): 17:15"}
+{"timestamp":"2026-04-14T05:47:15.436Z","level":"INFO","message":"--- ASSERT: [Creation Date | greater than (>) | \"09 Apr 26, 05:15 PM\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:47:16.445Z","level":"INFO","message":"Campaign Table [Creation Date] Raw Data: [\"10 Apr 26 03:30:32 PM +05:30\",\"10 Apr 26 03:29:24 PM +05:30\",\"09 Apr 26 07:22:50 PM +05:30\",\"09 Apr 26 05:31:32 PM +05:30\",\"09 Apr 26 05:28:21 PM +05:30\",\"09 Apr 26 05:26:34 PM +05:30\",\"09 Apr 26 05:25:16 PM +05:30\"]"}
+{"timestamp":"2026-04-14T05:47:16.474Z","level":"INFO","message":"PASS (Case 1): [Creation Date | greater than (>) | \"09 Apr 26, 05:15 PM\"] — 7 rows validated"}
+{"timestamp":"2026-04-14T05:47:16.602Z","level":"INFO","message":"Applied filter pill: Creation Date greater than (>)09 Apr 26, 05:15 PM +05:30"}
+{"timestamp":"2026-04-14T05:47:19.757Z","level":"INFO","message":"Selected operator: greater than or equals (>=)"}
+{"timestamp":"2026-04-14T05:47:19.759Z","level":"INFO","message":"Filter input: [Creation Date | greater than or equals (>=) | \"09 Apr 26 05:28:21 PM +05:30\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:47:19.984Z","level":"INFO","message":"Selecting date from picker: 9 April 2026"}
+{"timestamp":"2026-04-14T05:47:23.789Z","level":"INFO","message":"Date selected: 9 April 2026"}
+{"timestamp":"2026-04-14T05:47:23.791Z","level":"INFO","message":"Selecting time from picker (24h): 17:28"}
+{"timestamp":"2026-04-14T05:47:25.866Z","level":"INFO","message":"Minute \"28\" not in picker options [0,15,30,45] — snapped to \"15\""}
+{"timestamp":"2026-04-14T05:47:26.428Z","level":"INFO","message":"Time selected (24h): 17:15"}
+{"timestamp":"2026-04-14T05:47:43.464Z","level":"INFO","message":"--- ASSERT: [Creation Date | greater than or equals (>=) | \"09 Apr 26, 05:15 PM\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:47:44.484Z","level":"INFO","message":"Campaign Table [Creation Date] Raw Data: [\"10 Apr 26 03:30:32 PM +05:30\",\"10 Apr 26 03:29:24 PM +05:30\",\"09 Apr 26 07:22:50 PM +05:30\",\"09 Apr 26 05:31:32 PM +05:30\",\"09 Apr 26 05:28:21 PM +05:30\",\"09 Apr 26 05:26:34 PM +05:30\",\"09 Apr 26 05:25:16 PM +05:30\"]"}
+{"timestamp":"2026-04-14T05:47:44.517Z","level":"INFO","message":"PASS (Case 1): [Creation Date | greater than or equals (>=) | \"09 Apr 26, 05:15 PM\"] — 7 rows validated"}
+{"timestamp":"2026-04-14T05:47:44.642Z","level":"INFO","message":"Applied filter pill: Creation Date greater than or equals (>=)09 Apr 26, 05:15 PM +05:30"}
+{"timestamp":"2026-04-14T05:47:47.147Z","level":"INFO","message":"Selected filter column: Overall Add to Cart"}
+{"timestamp":"2026-04-14T05:47:49.384Z","level":"INFO","message":"Campaign Table [Overall Add to Cart] Raw Data: [\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\"]"}
+{"timestamp":"2026-04-14T05:47:49.385Z","level":"INFO","message":"Column Status: [Overall Add to Cart] → BLANK | randomValue=\"0\" | realValuesCount=0"}
+{"timestamp":"2026-04-14T05:47:51.921Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-14T05:47:51.922Z","level":"INFO","message":"Filter input: [Overall Add to Cart | equals (=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:48:08.984Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | equals (=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:48:09.181Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | equals (=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:48:09.276Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart equals (=)0"}
+{"timestamp":"2026-04-14T05:48:11.959Z","level":"INFO","message":"Selected operator: not equals (≠)"}
+{"timestamp":"2026-04-14T05:48:11.961Z","level":"INFO","message":"Filter input: [Overall Add to Cart | not equals (≠) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:48:28.573Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | not equals (≠) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:48:28.767Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | not equals (≠)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:48:28.867Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart not equals (≠)0"}
+{"timestamp":"2026-04-14T05:48:31.498Z","level":"INFO","message":"Selected operator: less than (<)"}
+{"timestamp":"2026-04-14T05:48:31.499Z","level":"INFO","message":"Filter input: [Overall Add to Cart | less than (<) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:48:48.308Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | less than (<) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:48:48.494Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | less than (<)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:48:48.583Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart less than (<)0"}
+{"timestamp":"2026-04-14T05:48:51.176Z","level":"INFO","message":"Selected operator: less than or equals (<=)"}
+{"timestamp":"2026-04-14T05:48:51.178Z","level":"INFO","message":"Filter input: [Overall Add to Cart | less than or equals (<=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:49:07.956Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | less than or equals (<=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:49:08.150Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | less than or equals (<=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:49:08.247Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart less than or equals (<=)0"}
+{"timestamp":"2026-04-14T05:49:11.025Z","level":"INFO","message":"Selected operator: greater than (>)"}
+{"timestamp":"2026-04-14T05:49:11.029Z","level":"INFO","message":"Filter input: [Overall Add to Cart | greater than (>) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:49:27.651Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | greater than (>) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:49:27.848Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | greater than (>)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:49:27.936Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart greater than (>)0"}
+{"timestamp":"2026-04-14T05:49:30.551Z","level":"INFO","message":"Selected operator: greater than or equals (>=)"}
+{"timestamp":"2026-04-14T05:49:30.553Z","level":"INFO","message":"Filter input: [Overall Add to Cart | greater than or equals (>=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:49:47.276Z","level":"INFO","message":"--- ASSERT: [Overall Add to Cart | greater than or equals (>=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:49:47.505Z","level":"INFO","message":"PASS (Case 2): [Overall Add to Cart | greater than or equals (>=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:49:47.630Z","level":"INFO","message":"Applied filter pill: Overall Add to Cart greater than or equals (>=)0"}
+{"timestamp":"2026-04-14T05:49:50.279Z","level":"INFO","message":"Selected filter column: No. of Trackers"}
+{"timestamp":"2026-04-14T05:49:51.808Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"1\",\"3\",\"3\",\"4\",\"0\",\"2\",\"1\",\"0\",\"0\",\"2\",\"3\",\"1\",\"3\",\"33\",\"3\"]"}
+{"timestamp":"2026-04-14T05:49:51.810Z","level":"INFO","message":"Column Status: [No. of Trackers] → DATA_PRESENT | randomValue=\"1\" | realValuesCount=15"}
+{"timestamp":"2026-04-14T05:49:54.095Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-14T05:49:54.098Z","level":"INFO","message":"Filter input: [No. of Trackers | equals (=) | \"3\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:50:10.868Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | equals (=) | \"3\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:50:11.997Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\",\"3\"]"}
+{"timestamp":"2026-04-14T05:50:12.040Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | equals (=) | \"3\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:50:12.096Z","level":"INFO","message":"Applied filter pill: No. of Trackers equals (=)3"}
+{"timestamp":"2026-04-14T05:50:16.164Z","level":"INFO","message":"Selected operator: not equals (≠)"}
+{"timestamp":"2026-04-14T05:50:16.166Z","level":"INFO","message":"Filter input: [No. of Trackers | not equals (≠) | \"2\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:50:33.753Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | not equals (≠) | \"2\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:50:34.959Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"1\",\"3\",\"3\",\"4\",\"0\",\"1\",\"0\",\"0\",\"3\",\"1\",\"3\",\"33\",\"3\",\"0\",\"7\"]"}
+{"timestamp":"2026-04-14T05:50:35.012Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | not equals (≠) | \"2\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:50:35.197Z","level":"INFO","message":"Applied filter pill: No. of Trackers not equals (≠)2"}
+{"timestamp":"2026-04-14T05:50:38.259Z","level":"INFO","message":"Selected operator: less than (<)"}
+{"timestamp":"2026-04-14T05:50:38.261Z","level":"INFO","message":"Filter input: [No. of Trackers | less than (<) | \"3\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:50:55.855Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | less than (<) | \"3\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:50:57.022Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"1\",\"0\",\"2\",\"1\",\"0\",\"0\",\"2\",\"1\",\"0\",\"2\",\"2\",\"0\",\"0\",\"0\",\"0\"]"}
+{"timestamp":"2026-04-14T05:50:57.099Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | less than (<) | \"3\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:50:57.284Z","level":"INFO","message":"Applied filter pill: No. of Trackers less than (<)3"}
+{"timestamp":"2026-04-14T05:51:02.921Z","level":"INFO","message":"Selected operator: less than or equals (<=)"}
+{"timestamp":"2026-04-14T05:51:02.922Z","level":"INFO","message":"Filter input: [No. of Trackers | less than or equals (<=) | \"3\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:51:20.604Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | less than or equals (<=) | \"3\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:51:21.683Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"1\",\"3\",\"3\",\"0\",\"2\",\"1\",\"0\",\"0\",\"2\",\"3\",\"1\",\"3\",\"3\",\"0\",\"2\"]"}
+{"timestamp":"2026-04-14T05:51:21.721Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | less than or equals (<=) | \"3\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:51:21.841Z","level":"INFO","message":"Applied filter pill: No. of Trackers less than or equals (<=)3"}
+{"timestamp":"2026-04-14T05:51:25.315Z","level":"INFO","message":"Selected operator: greater than (>)"}
+{"timestamp":"2026-04-14T05:51:25.317Z","level":"INFO","message":"Filter input: [No. of Trackers | greater than (>) | \"2\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:51:42.826Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | greater than (>) | \"2\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:51:43.917Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"3\",\"3\",\"4\",\"3\",\"3\",\"33\",\"3\",\"7\",\"4\",\"10\",\"9\",\"3\",\"7\",\"9\",\"9\"]"}
+{"timestamp":"2026-04-14T05:51:43.959Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | greater than (>) | \"2\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:51:44.110Z","level":"INFO","message":"Applied filter pill: No. of Trackers greater than (>)2"}
+{"timestamp":"2026-04-14T05:51:47.582Z","level":"INFO","message":"Selected operator: greater than or equals (>=)"}
+{"timestamp":"2026-04-14T05:51:47.585Z","level":"INFO","message":"Filter input: [No. of Trackers | greater than or equals (>=) | \"1\" | status=DATA_PRESENT]"}
+{"timestamp":"2026-04-14T05:52:05.177Z","level":"INFO","message":"--- ASSERT: [No. of Trackers | greater than or equals (>=) | \"1\" | status=DATA_PRESENT] ---"}
+{"timestamp":"2026-04-14T05:52:06.448Z","level":"INFO","message":"Campaign Table [No. of Trackers] Raw Data: [\"1\",\"3\",\"3\",\"4\",\"2\",\"1\",\"2\",\"3\",\"1\",\"3\",\"33\",\"3\",\"2\",\"7\",\"2\"]"}
+{"timestamp":"2026-04-14T05:52:06.483Z","level":"INFO","message":"PASS (Case 1): [No. of Trackers | greater than or equals (>=) | \"1\"] — 15 rows validated"}
+{"timestamp":"2026-04-14T05:52:06.631Z","level":"INFO","message":"Applied filter pill: No. of Trackers greater than or equals (>=)1"}
+{"timestamp":"2026-04-14T05:52:09.664Z","level":"INFO","message":"Selected filter column: Link Clicks"}
+{"timestamp":"2026-04-14T05:52:11.299Z","level":"INFO","message":"Campaign Table [Link Clicks] Raw Data: [\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\"]"}
+{"timestamp":"2026-04-14T05:52:11.300Z","level":"INFO","message":"Column Status: [Link Clicks] → BLANK | randomValue=\"0\" | realValuesCount=0"}
+{"timestamp":"2026-04-14T05:52:14.478Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-14T05:52:14.479Z","level":"INFO","message":"Filter input: [Link Clicks | equals (=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:52:32.352Z","level":"INFO","message":"--- ASSERT: [Link Clicks | equals (=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:52:32.543Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | equals (=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:52:32.629Z","level":"INFO","message":"Applied filter pill: Link Clicks equals (=)0"}
+{"timestamp":"2026-04-14T05:52:35.326Z","level":"INFO","message":"Selected operator: not equals (≠)"}
+{"timestamp":"2026-04-14T05:52:35.329Z","level":"INFO","message":"Filter input: [Link Clicks | not equals (≠) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:52:51.959Z","level":"INFO","message":"--- ASSERT: [Link Clicks | not equals (≠) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:52:52.214Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | not equals (≠)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:52:52.305Z","level":"INFO","message":"Applied filter pill: Link Clicks not equals (≠)0"}
+{"timestamp":"2026-04-14T05:52:54.852Z","level":"INFO","message":"Selected operator: less than (<)"}
+{"timestamp":"2026-04-14T05:52:54.853Z","level":"INFO","message":"Filter input: [Link Clicks | less than (<) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:53:11.684Z","level":"INFO","message":"--- ASSERT: [Link Clicks | less than (<) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:53:11.892Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | less than (<)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:53:11.981Z","level":"INFO","message":"Applied filter pill: Link Clicks less than (<)0"}
+{"timestamp":"2026-04-14T05:53:14.646Z","level":"INFO","message":"Selected operator: less than or equals (<=)"}
+{"timestamp":"2026-04-14T05:53:14.647Z","level":"INFO","message":"Filter input: [Link Clicks | less than or equals (<=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:53:31.237Z","level":"INFO","message":"--- ASSERT: [Link Clicks | less than or equals (<=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:53:31.427Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | less than or equals (<=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:53:31.515Z","level":"INFO","message":"Applied filter pill: Link Clicks less than or equals (<=)0"}
+{"timestamp":"2026-04-14T05:53:34.143Z","level":"INFO","message":"Selected operator: greater than (>)"}
+{"timestamp":"2026-04-14T05:53:34.144Z","level":"INFO","message":"Filter input: [Link Clicks | greater than (>) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:53:50.758Z","level":"INFO","message":"--- ASSERT: [Link Clicks | greater than (>) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:53:50.965Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | greater than (>)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:53:51.052Z","level":"INFO","message":"Applied filter pill: Link Clicks greater than (>)0"}
+{"timestamp":"2026-04-14T05:53:53.652Z","level":"INFO","message":"Selected operator: greater than or equals (>=)"}
+{"timestamp":"2026-04-14T05:53:53.654Z","level":"INFO","message":"Filter input: [Link Clicks | greater than or equals (>=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:54:10.247Z","level":"INFO","message":"--- ASSERT: [Link Clicks | greater than or equals (>=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:54:10.441Z","level":"INFO","message":"PASS (Case 2): [Link Clicks | greater than or equals (>=)] — Column is BLANK, \"No Data Available\" displayed"}
+{"timestamp":"2026-04-14T05:54:10.557Z","level":"INFO","message":"Applied filter pill: Link Clicks greater than or equals (>=)0"}
+{"timestamp":"2026-04-14T05:54:13.917Z","level":"INFO","message":"Selected filter column: Total Product Views"}
+{"timestamp":"2026-04-14T05:54:16.361Z","level":"INFO","message":"Campaign Table [Total Product Views] Raw Data: [\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\",\"-\"]"}
+{"timestamp":"2026-04-14T05:54:16.362Z","level":"INFO","message":"Column Status: [Total Product Views] → BLANK | randomValue=\"0\" | realValuesCount=0"}
+{"timestamp":"2026-04-14T05:54:19.132Z","level":"INFO","message":"Selected operator: equals (=)"}
+{"timestamp":"2026-04-14T05:54:19.134Z","level":"INFO","message":"Filter input: [Total Product Views | equals (=) | \"0\" | status=BLANK]"}
+{"timestamp":"2026-04-14T05:54:29.320Z","level":"INFO","message":"--- ASSERT: [Total Product Views | equals (=) | \"0\" | status=BLANK] ---"}
+{"timestamp":"2026-04-14T05:54:29.359Z","level":"INFO","message":"Column [Total Product Views] not readable after filter: locator.count: Target page, context or browser has been closed"}
+{"timestamp":"2026-04-14T05:54:29.370Z","level":"INFO","message":"PASS (Case 1): [Total Product Views | equals (=) | \"0\"] — 0 rows validated"}
